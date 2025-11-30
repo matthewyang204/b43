@@ -1,0 +1,2 @@
+debian/.placeholder /usr/lib/firmware/b43legacy/
+debian/org.kernel.drivers.firmware-b43legacy-installer.metainfo.xml usr/share/metainfo

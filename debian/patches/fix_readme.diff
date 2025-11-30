@@ -1,0 +1,14 @@
+Description: Update url address in README file
+Author: Jean-Michel Nirgal Vourgère <jmv_deb@nirgal.com>
+Last-Update: 2016-07-16
+--- a/README
++++ b/README
+@@ -40,7 +40,7 @@ Where can I find some driver source file
+ ------------------------------------------
+ 
+ Please check the references at
+-http://www.linuxwireless.org/en/users/Drivers/bcm43xx#devicefirmware
++http://www.linuxwireless.org/en/users/Drivers/b43/
+ 
+ It is recommended that you extract firmware for both b43 and b43legacy in
+ order to support both types of cards on your system.
